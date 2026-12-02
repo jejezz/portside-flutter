@@ -93,7 +93,7 @@ Releasing: `scripts/bump-version.sh patch`, merge, then tag `vX.Y.Z` — CI buil
 
 ## Credits
 
-- Font: [SeoulNamsan](https://www.seoul.go.kr/seoul/font.do) (Seoul Metropolitan Government)
+- Font: [Gowun Dodum](https://github.com/yangheeryu/Gowun-Dodum) (SIL Open Font License)
 - App icon glyph: [Icons8](https://icons8.com)
 - Serial port access: [libserialport](https://sigrok.org/wiki/Libserialport) (LGPL-3.0, dynamically linked)
 

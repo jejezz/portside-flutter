@@ -93,7 +93,7 @@ flutter run -d macos
 
 ## 크레딧
 
-- 글꼴: [서울남산체](https://www.seoul.go.kr/seoul/font.do) (서울특별시)
+- 글꼴: [고운돋움](https://github.com/yangheeryu/Gowun-Dodum) (SIL OFL)
 - 앱 아이콘 글리프: [Icons8](https://icons8.com)
 - 시리얼 포트 접근: [libserialport](https://sigrok.org/wiki/Libserialport) (LGPL-3.0, 동적 링크)
 

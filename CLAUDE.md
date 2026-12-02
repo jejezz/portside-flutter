@@ -5,7 +5,7 @@ https://github.com/jejezz/application-release-templates/tree/main/conventions
 규약을 따른다. 이 앱에 적용된 규약 버전: conventions-v1
 
 규약과 다르게 정한 것 (이유는 DESIGN.md Phase 14):
-- SeoulNamsan 300 굵기를 유지하고 텍스트 테마 전체를 w300으로 둔다.
+- 글꼴은 고운돋움(굵기 400 하나)이다. 예전에는 서울남산체 Light(300)로 텍스트 테마 전체를 w300으로 두어 가벼운 인상을 냈지만, 고운돋움에는 300이 없어 `lib/app.dart` 의 w300 요청은 보통 굵기로 그려진다(DESIGN.md Phase 16).
 - 터미널 색상 테마는 앱 테마와 별개로 `terminal_palette` 키에 저장한다.
 
 - 화면 문구는 `lib/l10n/app_ko.arb`(기준)와 `app_en.arb`에 함께 추가하고 `flutter gen-l10n`을 실행한다.

@@ -17,8 +17,9 @@ import 'theme/tokens.dart';
 import 'update/update_service.dart';
 import 'utils/app_shortcuts.dart';
 
-/// 메뉴/버튼/라벨을 SeoulNamsan Light(300)로 그린다 — Material 기본 굵기는
-/// 이 앱의 인상과 맞지 않아서 텍스트 테마 전체를 가볍게 둔다. 크기는 공통
+/// 메뉴/버튼/라벨의 굵기를 w300으로 요청한다 — 서울남산체 Light(300)가 있을 때의
+/// 설계다. 고운돋움에는 300이 없어 지금은 보통 굵기(400)로 그려진다(DESIGN.md Phase 16).
+/// Material 기본 굵기는 이 앱의 인상과 맞지 않아서 텍스트 테마 전체를 가볍게 두려던 것이다. 크기는 공통
 /// 테마의 데스크톱 밀도(본문 13)를 그대로 쓴다.
 TextTheme _lightWeight(TextTheme base) {
   TextStyle? light(TextStyle? style) => style?.copyWith(fontWeight: FontWeight.w300);
